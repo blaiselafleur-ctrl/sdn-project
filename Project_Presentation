@@ -1,0 +1,47 @@
+Chosen Project
+Performance and Features: Mitigating the Low-Rate TCP-Targeted DoS Attack via SDN
+
+Main Idea
+The objective of this project is to investigate how a Software-Defined Networking (SDN) controller can detect
+and mitigate low-rate TCP-targeted Denial of Service (DoS) attacks. With a simulated environment we will conduct a
+baseline test, then a test with a DoS attack being conducted, and finally a test being conducted with a SDN controller
+mitigating the DoS attacks and compare the results.
+
+What is a DoS Attack?
+A DoS attack occurs when a malicious actor attempts to disrupt the availability of a network, server, or service.
+The goal is to prevent legitimate users from accessing the targeted resource by overwhelming it or exhausting its 
+available resources.
+
+Unlike traditional high-volume DoS attacks, low-rate attacks are desinged to remain relatively difficult to 
+detect because they generate less traffic while still degrading network performance.
+
+What is an SDN Controller?
+
+A SDN controller is the main control component of an SDN network. it manages network behavior by communicating
+with network switches and determining how traffic should be forwarded.
+
+The controller in this project will monitor network traffic, identify low-rate DoS attack patterns, and implement 
+mitigation rules to prevent malicious traffic from disrupting legitimate network communications.
+
+Where are we at?
+so far, we have successfully assembled the network topology for this project. our simulated environment consists of
+four hosts, two switches, and an SDN controller.
+
+We have tested network connectivity and verified that communication between Switch 1 and Switch 2 is limited to 10
+Mbps, matching the bandwidth limitation established in the research paper.
+
+We have also developed and implemented a simulated attack between H1 and H3, which communicate through the 
+switch-to-switch connection.
+
+Next Steps?
+Our next step is to develop the SDN controller functionality that will detect susupicious network traffic and 
+determine when a DoS attack is occuing.
+
+Once this step is complted we can develop mitigation rules that allow the controller to respond to the attack 
+dynamically. these rules will be communicated to the network swithcs to restrict or manage malicious traffic.
+
+Our primary performance metric will include:
+1. RTT: Measureing the time required for packets to travel between hosts and return.
+2. Packet Loss: Measures the percentage of packets that failt o reach their destination.
+3. TCP Throughput: Measures the amount of data succussfully transfrred over the network.
+4. Network Performance: Evaluates how effectively legitimate traffic is maintained during an attack.

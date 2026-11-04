@@ -1,0 +1,23 @@
+timestamp,phase,test,source,destination,metric,value,unit,details
+2026-10-28T17:39:26,baseline,pingAll,all_hosts,all_hosts,packet_loss,0.0,%,
+2026-10-28T17:39:35,baseline,ping,h1,h3,packet_loss,0.0,%,
+2026-10-28T17:39:35,baseline,ping,h1,h3,packets_received,10.0,packets,
+2026-10-28T17:39:35,baseline,ping,h1,h3,min_rtt,0.009,ms,
+2026-10-28T17:39:35,baseline,ping,h1,h3,avg_rtt,0.226,ms,
+2026-10-28T17:39:35,baseline,ping,h1,h3,max_rtt,0.347,ms,
+2026-10-28T17:39:35,baseline,ping,h1,h3,rtt_mdev,0.088,ms,
+2026-10-28T17:39:44,baseline,ping,h1,h4,packet_loss,0.0,%,
+2026-10-28T17:39:44,baseline,ping,h1,h4,packets_received,10.0,packets,
+2026-10-28T17:39:44,baseline,ping,h1,h4,min_rtt,10.231,ms,
+2026-10-28T17:39:44,baseline,ping,h1,h4,avg_rtt,27.85,ms,
+2026-10-28T17:39:44,baseline,ping,h1,h4,max_rtt,44.339,ms,
+2026-10-28T17:39:44,baseline,ping,h1,h4,rtt_mdev,10.807,ms,
+2026-10-28T17:39:57,baseline,iperf3_tcp,h1,h4,receiver_throughput,5.8929,Mbit/s,Duration: 10s; receiver-side measurement
+2026-10-28T17:39:57,baseline,iperf3_tcp,h1,h4,sender_throughput,7.9499,Mbit/s,Duration: 10s
+2026-10-28T17:39:57,baseline,iperf3_tcp,h1,h4,tcp_retransmits,0,count,
+2026-10-28T17:40:10,attack,ping,h1,h4,packet_loss,0.0,%,
+2026-10-28T17:40:10,attack,ping,h1,h4,packets_received,10.0,packets,
+2026-10-28T17:40:10,attack,ping,h1,h4,min_rtt,66.653,ms,
+2026-10-28T17:40:10,attack,ping,h1,h4,avg_rtt,447.753,ms,
+2026-10-28T17:40:10,attack,ping,h1,h4,max_rtt,993.986,ms,
+2026-10-28T17:40:10,attack,ping,h1,h4,rtt_mdev,274.346,ms,
