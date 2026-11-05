@@ -202,6 +202,7 @@ def run_attack_phase(net, csv_file, log_file, tcp_script,
         raise FileNotFoundError(f"TCP burst script not found: {tcp_script}")
 
     h1 = net.get("h1")
+    h2 = net.get("h2")
     h4 = net.get("h4")
     receiver_log = tcp_script.parent / "results" / "tcp_receiver_attack.log"
     client_log = tcp_script.parent / "results" / "tcp_burst_client.log"
@@ -231,7 +232,7 @@ def run_attack_phase(net, csv_file, log_file, tcp_script,
                 f"TCP receiver exited early. Check {receiver_log}."
             )
 
-        client_proc = h1.popen(
+        client_proc = h2.popen(
             ["python3", str(tcp_script), "client",
              str(duration), str(burst), str(period), HOSTS["h4"]],
             stdout=client_file,
@@ -266,10 +267,10 @@ def run_attack_phase(net, csv_file, log_file, tcp_script,
 
         ping_output, _ = ping_proc.communicate(timeout=PING_COUNT + 15)
         with open(log_file, "a", encoding="utf-8") as file:
-            file.write("\n--- attack-phase ping h1->h4 ---\n")
+            file.write("\n--- attack-phase ping h2->h4 ---\n")
             file.write(ping_output + "\n")
         print(ping_output, flush=True)
-        parse_ping_output(ping_output, "attack", "h1", "h4",
+        parse_ping_output(ping_output, "attack", "h2", "h4",
                           csv_file, log_file)
 
         iperf_output, _ = iperf_proc.communicate(timeout=min(IPERF_DURATION, duration) + 20)

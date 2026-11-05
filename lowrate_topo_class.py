@@ -40,16 +40,16 @@ def create_topology():
     h5 = net.addHost("h5", ip="10.0.0.5/24")
     h6 = net.addHost("h6", ip="10.0.0.6/24")
 
-    net.addLink(h1, s1)
-    net.addLink(h2, s1)
-    net.addLink(h3, s1)
+    net.addLink(h1, s1, bw=100)
+    net.addLink(h2, s1, bw=100)
+    net.addLink(h3, s1, bw=100)
 
     # Preserve the original inter-switch traffic shaping.
     net.addLink(s1, s2, bw=10, delay="5ms")
 
-    net.addLink(h4, s2)
-    net.addLink(h5, s2)
-    net.addLink(h6, s2)
+    net.addLink(h4, s2, bw=100)
+    net.addLink(h5, s2, bw=100)
+    net.addLink(h6, s2, bw=100)
 
     return net
 

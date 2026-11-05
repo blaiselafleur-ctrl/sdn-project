@@ -1,0 +1,41 @@
+[2026-11-05 02:31:14] Experiment mode: baseline
+[2026-11-05 02:31:14] Controller target: 127.0.0.1:6653
+[2026-11-05 02:31:14] CSV results: /home/ubuntu/sdn-project/results/experiment_baseline_20261105_023114.csv
+[2026-11-05 02:31:14] Creating and starting Mininet topology.
+[2026-11-05 02:31:16] All six host names and IP addresses verified.
+[2026-11-05 02:31:16] Starting baseline measurements.
+[2026-11-05 02:31:16] Baseline initial pingAll packet loss: 0.0%
+[2026-11-05 02:31:16] Starting baseline pair test: h1 -> h5
+[2026-11-05 02:31:16] BASELINE PING: h1 -> h5
+
+--- baseline ping h1->h5 ---
+PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=26.0 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=31.1 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=36.6 ms
+64 bytes from 10.0.0.5: icmp_seq=4 ttl=64 time=17.6 ms
+64 bytes from 10.0.0.5: icmp_seq=5 ttl=64 time=23.1 ms
+64 bytes from 10.0.0.5: icmp_seq=6 ttl=64 time=10.4 ms
+64 bytes from 10.0.0.5: icmp_seq=7 ttl=64 time=38.1 ms
+64 bytes from 10.0.0.5: icmp_seq=8 ttl=64 time=28.2 ms
+64 bytes from 10.0.0.5: icmp_seq=9 ttl=64 time=28.7 ms
+64 bytes from 10.0.0.5: icmp_seq=10 ttl=64 time=24.8 ms
+
+--- 10.0.0.5 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9427ms
+rtt min/avg/max/mdev = 10.423/26.468/38.111/7.863 ms
+
+[2026-11-05 02:31:26] BASELINE IPERF3 TCP: h1 -> h5, 10s
+[2026-11-05 02:31:57] ERROR: iperf3 h1->h5 timed out.
+[2026-11-05 02:31:57] Starting baseline pair test: h2 -> h1
+[2026-11-05 02:31:57] BASELINE PING: h2 -> h1
+
+--- baseline ping h2->h1 ---
+/proc/10194/ns/net: No such file or directory
+
+[2026-11-05 02:31:57] WARNING: Could not parse packet loss for h2->h1.
+[2026-11-05 02:31:57] WARNING: Could not parse RTT statistics for h2->h1.
+[2026-11-05 02:31:57] BASELINE IPERF3 TCP: h2 -> h1, 10s
+[2026-11-05 02:31:58] EXPERIMENT FAILED: RuntimeError: iperf3 server on h1 exited early: /proc/10192/ns/net: No such file or directory
+
+[2026-11-05 02:31:58] Stopping Mininet.

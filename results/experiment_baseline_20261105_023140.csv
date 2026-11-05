@@ -1,0 +1,17 @@
+timestamp,phase,test,source,destination,metric,value,unit,details
+2026-11-05T02:31:43,baseline,pingAll_before,all_hosts,all_hosts,packet_loss,0.0,%,
+2026-11-05T02:31:52,baseline,ping,h1,h5,packet_loss,0.0,%,
+2026-11-05T02:31:52,baseline,ping,h1,h5,packets_received,10.0,packets,
+2026-11-05T02:31:52,baseline,ping,h1,h5,min_rtt,10.055,ms,
+2026-11-05T02:31:52,baseline,ping,h1,h5,avg_rtt,28.411,ms,
+2026-11-05T02:31:52,baseline,ping,h1,h5,max_rtt,35.271,ms,
+2026-11-05T02:31:52,baseline,ping,h1,h5,rtt_mdev,7.3,ms,
+2026-11-05T02:31:52,baseline,ping,h1,h5,return_code,0,exit_status,
+2026-11-05T02:32:05,baseline,iperf3_tcp,h1,h5,client_return_code,0,exit_status,
+2026-11-05T02:32:05,baseline,iperf3_tcp,h1,h5,receiver_throughput,5.724,Mbit/s,Duration: 10s; receiver-side measurement
+2026-11-05T02:32:05,baseline,iperf3_tcp,h1,h5,sender_throughput,7.75,Mbit/s,Duration: 10s
+2026-11-05T02:32:05,baseline,iperf3_tcp,h1,h5,tcp_retransmits,0,count,
+2026-11-05T02:32:05,baseline,iperf3_tcp,h1,h5,connection_success,1,boolean,
+2026-11-05T02:32:14,baseline,ping,h2,h1,return_code,-15,exit_status,
+2026-11-05T02:32:45,baseline,iperf3_tcp,h2,h1,connection_success,0,boolean,iperf3 client timed out
+2026-11-05T02:32:45,baseline,ping,h6,h1,return_code,1,exit_status,

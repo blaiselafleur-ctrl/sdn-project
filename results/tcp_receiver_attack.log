@@ -1,0 +1,19 @@
+TCP test receiver listening on port 5001
+Connection from ('10.0.0.2', 39578)
+Received: 5.230 Mbps; total: 654,160 bytes
+Received: 6.007 Mbps; total: 1,406,256 bytes
+Received: 6.534 Mbps; total: 2,229,096 bytes
+Received: 4.698 Mbps; total: 2,818,432 bytes
+Received: 4.690 Mbps; total: 3,407,768 bytes
+Received: 4.707 Mbps; total: 3,999,752 bytes
+Received: 3.910 Mbps; total: 4,489,424 bytes
+Received: 3.870 Mbps; total: 4,975,952 bytes
+Received: 4.148 Mbps; total: 5,576,872 bytes
+Received: 3.859 Mbps; total: 6,063,152 bytes
+Received: 3.697 Mbps; total: 6,525,312 bytes
+Received: 4.264 Mbps; total: 7,139,264 bytes
+Received: 4.917 Mbps; total: 7,760,456 bytes
+Received: 2.359 Mbps; total: 8,055,848 bytes
+Received: 6.587 Mbps; total: 8,879,760 bytes
+Received: 1.798 Mbps; total: 9,147,640 bytes
+Received: 4.911 Mbps; total: 9,761,592 bytes
