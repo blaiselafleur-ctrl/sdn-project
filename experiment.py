@@ -189,8 +189,8 @@ def run_baseline(net, csv_file, log_file):
         record(csv_file, "baseline", "pingAll", "all_hosts", "all_hosts",
                "packet_loss", float(loss), "%")
 
-    run_ping(net, "baseline", "h1", "h3", csv_file, log_file)
     run_ping(net, "baseline", "h1", "h4", csv_file, log_file)
+    run_ping(net, "baseline", "h1", "h3", csv_file, log_file)
     run_iperf(net, "baseline", csv_file, log_file)
     write_log("Baseline measurements completed.", log_file)
 
