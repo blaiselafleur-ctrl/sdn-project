@@ -1,0 +1,11 @@
+[2026-12-02T04:58:28+00:00] ======================================================================
+[2026-12-02T04:58:28+00:00] STARTING AUTOMATED 40-TRIAL SDN EXPERIMENT
+[2026-12-02T04:58:28+00:00] Output directory: /home/ubuntu/sdn-project/results_40_trials
+[2026-12-02T04:58:28+00:00] Master CSV: /home/ubuntu/sdn-project/results_40_trials/master_results_20261202_045828.csv
+[2026-12-02T04:58:28+00:00] Summary CSV: /home/ubuntu/sdn-project/results_40_trials/group_summary_20261202_045828.csv
+[2026-12-02T04:58:28+00:00] Probe: h1 -> h4, TCP port 1200, 100s
+[2026-12-02T04:58:28+00:00] Attack: h2 -> h4, TCP port 5001, 70s
+[2026-12-02T04:58:28+00:00] Groups selected: ('A', 'B', 'C', 'D')
+[2026-12-02T04:58:28+00:00] ======================================================================
+[2026-12-02T04:58:28+00:00] STARTING GROUP A: Legitimate baseline
+[2026-12-02T04:58:28+00:00] Starting Group A, trial 1/10.

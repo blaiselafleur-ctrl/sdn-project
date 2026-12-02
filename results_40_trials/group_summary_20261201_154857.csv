@@ -1,5 +1,0 @@
-group,group_name,total_trials,completed_trials,failed_trials,mean_probe_receiver_mbps,mean_baseline_mbps,detected_trials,mitigation_trials,expected_victim_trials
-A,Legitimate baseline,10,10,0,5.1151,5.2932,0,0,0
-B,Attack with mitigation,10,10,0,3.8217,5.8441,10,0,10
-C,Attack without mitigation,10,10,0,3.8244,6.0528,10,0,10
-D,Attack profile variation,10,10,0,3.1683,4.8374,10,0,10
