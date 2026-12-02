@@ -1,0 +1,450 @@
+2 RLock(s) were not greened, to fix this error make sure you run eventlet.monkey_patch() before importing any other modules.
+loading app SDN_Mittigation_Stage2_5.py
+loading app os_ken.controller.ofp_handler
+instantiating app SDN_Mittigation_Stage2_5.py of SDNMitigation
+SDN Mitigation Controller initialized: attacker=10.0.0.2 victim=10.0.0.4
+instantiating app os_ken.controller.ofp_handler of OFPHandler
+SWITCH DISCONNECTED: dpid=None
+SWITCH DISCONNECTED: dpid=None
+SWITCH CONNECTED: dpid=1
+SWITCH CONNECTED: dpid=2
+TCP_SAMPLE elapsed_s=0.566 wall_time2026-12-01T16:47:41.108+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=1.079 wall_time2026-12-01T16:47:41.621+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=1.638 wall_time2026-12-01T16:47:42.180+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=2.278 wall_time2026-12-01T16:47:42.820+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=2.865 wall_time2026-12-01T16:47:43.407+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=3.365 wall_time2026-12-01T16:47:43.907+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=3.996 wall_time2026-12-01T16:47:44.538+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=4.503 wall_time2026-12-01T16:47:45.045+00:00 total_s1=4.076 Mbps probe_h1_to_h4=4.076 Mbpsattack_h2_to_h4=0.000 Mbps
+TIMING event=Probe_first_seen elapsed_s=4.503 wall_time=2026-12-01T16:47:45.045+00:00
+LEGITIMATE PROBE DETECTED: Beginning baseline collection
+BASELINE COLLECTION: 1/40 samples probe=4.076 Mbps
+TCP_SAMPLE elapsed_s=5.129 wall_time2026-12-01T16:47:45.671+00:00 total_s1=7.415 Mbps probe_h1_to_h4=7.415 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 2/40 samples probe=7.415 Mbps
+TCP_SAMPLE elapsed_s=5.629 wall_time2026-12-01T16:47:46.171+00:00 total_s1=4.621 Mbps probe_h1_to_h4=4.621 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 3/40 samples probe=4.621 Mbps
+TCP_SAMPLE elapsed_s=6.148 wall_time2026-12-01T16:47:46.691+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=6.673 wall_time2026-12-01T16:47:47.215+00:00 total_s1=11.266 Mbps probe_h1_to_h4=11.266 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 4/40 samples probe=11.266 Mbps
+TCP_SAMPLE elapsed_s=7.173 wall_time2026-12-01T16:47:47.715+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=7.677 wall_time2026-12-01T16:47:48.219+00:00 total_s1=5.133 Mbps probe_h1_to_h4=5.133 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 5/40 samples probe=5.133 Mbps
+TCP_SAMPLE elapsed_s=8.176 wall_time2026-12-01T16:47:48.719+00:00 total_s1=5.246 Mbps probe_h1_to_h4=5.246 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 6/40 samples probe=5.246 Mbps
+TCP_SAMPLE elapsed_s=8.692 wall_time2026-12-01T16:47:49.234+00:00 total_s1=10.060 Mbps probe_h1_to_h4=10.060 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 7/40 samples probe=10.060 Mbps
+TCP_SAMPLE elapsed_s=9.302 wall_time2026-12-01T16:47:49.844+00:00 total_s1=1.265 Mbps probe_h1_to_h4=1.265 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 8/40 samples probe=1.265 Mbps
+TCP_SAMPLE elapsed_s=9.944 wall_time2026-12-01T16:47:50.486+00:00 total_s1=7.482 Mbps probe_h1_to_h4=7.482 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 9/40 samples probe=7.482 Mbps
+TCP_SAMPLE elapsed_s=10.443 wall_time2026-12-01T16:47:50.985+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=10.963 wall_time2026-12-01T16:47:51.505+00:00 total_s1=6.460 Mbps probe_h1_to_h4=6.460 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 10/40 samples probe=6.460 Mbps
+TCP_SAMPLE elapsed_s=11.464 wall_time2026-12-01T16:47:52.006+00:00 total_s1=6.446 Mbps probe_h1_to_h4=6.446 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 11/40 samples probe=6.446 Mbps
+TCP_SAMPLE elapsed_s=11.966 wall_time2026-12-01T16:47:52.508+00:00 total_s1=5.020 Mbps probe_h1_to_h4=5.020 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 12/40 samples probe=5.020 Mbps
+TCP_SAMPLE elapsed_s=12.466 wall_time2026-12-01T16:47:53.008+00:00 total_s1=4.545 Mbps probe_h1_to_h4=4.545 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 13/40 samples probe=4.545 Mbps
+TCP_SAMPLE elapsed_s=12.980 wall_time2026-12-01T16:47:53.522+00:00 total_s1=4.181 Mbps probe_h1_to_h4=4.181 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 14/40 samples probe=4.181 Mbps
+TCP_SAMPLE elapsed_s=13.506 wall_time2026-12-01T16:47:54.048+00:00 total_s1=4.178 Mbps probe_h1_to_h4=4.178 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 15/40 samples probe=4.178 Mbps
+TCP_SAMPLE elapsed_s=14.054 wall_time2026-12-01T16:47:54.596+00:00 total_s1=4.508 Mbps probe_h1_to_h4=4.508 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 16/40 samples probe=4.508 Mbps
+TCP_SAMPLE elapsed_s=14.582 wall_time2026-12-01T16:47:55.124+00:00 total_s1=4.559 Mbps probe_h1_to_h4=4.559 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 17/40 samples probe=4.559 Mbps
+TCP_SAMPLE elapsed_s=15.106 wall_time2026-12-01T16:47:55.648+00:00 total_s1=4.916 Mbps probe_h1_to_h4=4.916 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 18/40 samples probe=4.916 Mbps
+TCP_SAMPLE elapsed_s=15.611 wall_time2026-12-01T16:47:56.153+00:00 total_s1=5.470 Mbps probe_h1_to_h4=5.470 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 19/40 samples probe=5.470 Mbps
+TCP_SAMPLE elapsed_s=16.137 wall_time2026-12-01T16:47:56.679+00:00 total_s1=5.599 Mbps probe_h1_to_h4=5.599 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 20/40 samples probe=5.599 Mbps
+TCP_SAMPLE elapsed_s=16.639 wall_time2026-12-01T16:47:57.181+00:00 total_s1=5.721 Mbps probe_h1_to_h4=5.721 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 21/40 samples probe=5.721 Mbps
+TCP_SAMPLE elapsed_s=17.246 wall_time2026-12-01T16:47:57.789+00:00 total_s1=3.906 Mbps probe_h1_to_h4=3.906 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 22/40 samples probe=3.906 Mbps
+TCP_SAMPLE elapsed_s=17.787 wall_time2026-12-01T16:47:58.329+00:00 total_s1=5.795 Mbps probe_h1_to_h4=5.795 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 23/40 samples probe=5.795 Mbps
+TCP_SAMPLE elapsed_s=18.312 wall_time2026-12-01T16:47:58.854+00:00 total_s1=4.069 Mbps probe_h1_to_h4=4.069 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 24/40 samples probe=4.069 Mbps
+TCP_SAMPLE elapsed_s=18.922 wall_time2026-12-01T16:47:59.464+00:00 total_s1=3.208 Mbps probe_h1_to_h4=3.208 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 25/40 samples probe=3.208 Mbps
+TCP_SAMPLE elapsed_s=19.480 wall_time2026-12-01T16:48:00.022+00:00 total_s1=5.127 Mbps probe_h1_to_h4=5.127 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 26/40 samples probe=5.127 Mbps
+TCP_SAMPLE elapsed_s=19.992 wall_time2026-12-01T16:48:00.534+00:00 total_s1=4.814 Mbps probe_h1_to_h4=4.814 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 27/40 samples probe=4.814 Mbps
+TCP_SAMPLE elapsed_s=20.501 wall_time2026-12-01T16:48:01.043+00:00 total_s1=5.034 Mbps probe_h1_to_h4=5.034 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 28/40 samples probe=5.034 Mbps
+TCP_SAMPLE elapsed_s=21.008 wall_time2026-12-01T16:48:01.550+00:00 total_s1=5.823 Mbps probe_h1_to_h4=5.823 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 29/40 samples probe=5.823 Mbps
+TCP_SAMPLE elapsed_s=21.513 wall_time2026-12-01T16:48:02.055+00:00 total_s1=5.209 Mbps probe_h1_to_h4=5.209 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 30/40 samples probe=5.209 Mbps
+TCP_SAMPLE elapsed_s=22.014 wall_time2026-12-01T16:48:02.556+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+TCP_SAMPLE elapsed_s=22.525 wall_time2026-12-01T16:48:03.067+00:00 total_s1=9.754 Mbps probe_h1_to_h4=9.754 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 31/40 samples probe=9.754 Mbps
+TCP_SAMPLE elapsed_s=23.166 wall_time2026-12-01T16:48:03.709+00:00 total_s1=3.991 Mbps probe_h1_to_h4=3.991 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 32/40 samples probe=3.991 Mbps
+TCP_SAMPLE elapsed_s=23.809 wall_time2026-12-01T16:48:04.352+00:00 total_s1=3.506 Mbps probe_h1_to_h4=3.506 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 33/40 samples probe=3.506 Mbps
+TCP_SAMPLE elapsed_s=24.310 wall_time2026-12-01T16:48:04.852+00:00 total_s1=5.616 Mbps probe_h1_to_h4=5.616 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 34/40 samples probe=5.616 Mbps
+TCP_SAMPLE elapsed_s=24.829 wall_time2026-12-01T16:48:05.371+00:00 total_s1=5.566 Mbps probe_h1_to_h4=5.566 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 35/40 samples probe=5.566 Mbps
+TCP_SAMPLE elapsed_s=25.340 wall_time2026-12-01T16:48:05.882+00:00 total_s1=5.216 Mbps probe_h1_to_h4=5.216 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 36/40 samples probe=5.216 Mbps
+TCP_SAMPLE elapsed_s=25.986 wall_time2026-12-01T16:48:06.529+00:00 total_s1=3.966 Mbps probe_h1_to_h4=3.966 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 37/40 samples probe=3.966 Mbps
+TCP_SAMPLE elapsed_s=26.633 wall_time2026-12-01T16:48:07.175+00:00 total_s1=3.818 Mbps probe_h1_to_h4=3.818 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 38/40 samples probe=3.818 Mbps
+TCP_SAMPLE elapsed_s=27.141 wall_time2026-12-01T16:48:07.683+00:00 total_s1=5.467 Mbps probe_h1_to_h4=5.467 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 39/40 samples probe=5.467 Mbps
+TCP_SAMPLE elapsed_s=27.652 wall_time2026-12-01T16:48:08.195+00:00 total_s1=5.632 Mbps probe_h1_to_h4=5.632 Mbpsattack_h2_to_h4=0.000 Mbps
+BASELINE COLLECTION: 40/40 samples probe=5.632 Mbps
+TIMING event=BASELINE_ESTABLISHED elapsed_s=27.653 wall_time=2026-12-01T16:48:08.195+00:00
+P BASELINE ESTABLISHED: h1 -> h4 median =5.130 Mbps from 40 samples
+TCP_SAMPLE elapsed_s=28.167 wall_time2026-12-01T16:48:08.709+00:00 total_s1=4.886 Mbps probe_h1_to_h4=4.886 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=False probe=4.886 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=0 sustained_count=0
+TCP_SAMPLE elapsed_s=28.668 wall_time2026-12-01T16:48:09.210+00:00 total_s1=4.781 Mbps probe_h1_to_h4=4.781 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=False probe=4.781 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=0 sustained_count=0
+TCP_SAMPLE elapsed_s=29.201 wall_time2026-12-01T16:48:09.743+00:00 total_s1=6.682 Mbps probe_h1_to_h4=6.682 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=False probe=6.682 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=0 sustained_count=0
+TCP_SAMPLE elapsed_s=29.726 wall_time2026-12-01T16:48:10.268+00:00 total_s1=7.704 Mbps probe_h1_to_h4=7.704 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=False probe=7.704 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=0 sustained_count=0
+TCP_SAMPLE elapsed_s=30.229 wall_time2026-12-01T16:48:10.771+00:00 total_s1=5.117 Mbps probe_h1_to_h4=4.646 Mbpsattack_h2_to_h4=0.471 Mbps
+TIMING event=ATTACK_FIRST_SEEN elapsed_s=30.229 wall_time=2026-12-01T16:48:10.771+00:00
+[DETECTION_CHECK] P=False F=False probe=4.646 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=1
+TCP_SAMPLE elapsed_s=30.741 wall_time2026-12-01T16:48:11.283+00:00 total_s1=6.299 Mbps probe_h1_to_h4=5.053 Mbpsattack_h2_to_h4=1.246 Mbps
+[DETECTION_CHECK] P=False F=False probe=5.053 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=2
+TCP_SAMPLE elapsed_s=31.385 wall_time2026-12-01T16:48:11.927+00:00 total_s1=5.729 Mbps probe_h1_to_h4=3.885 Mbpsattack_h2_to_h4=1.844 Mbps
+[DETECTION_CHECK] P=False F=False probe=3.885 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=1 sustained_count=3
+TCP_SAMPLE elapsed_s=31.972 wall_time2026-12-01T16:48:12.514+00:00 total_s1=5.703 Mbps probe_h1_to_h4=3.937 Mbpsattack_h2_to_h4=1.766 Mbps
+[DETECTION_CHECK] P=False F=False probe=3.937 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=1 sustained_count=4
+TCP_SAMPLE elapsed_s=32.472 wall_time2026-12-01T16:48:13.014+00:00 total_s1=6.462 Mbps probe_h1_to_h4=4.410 Mbpsattack_h2_to_h4=2.052 Mbps
+[DETECTION_CHECK] P=False F=False probe=4.410 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=5
+TCP_SAMPLE elapsed_s=32.983 wall_time2026-12-01T16:48:13.525+00:00 total_s1=3.950 Mbps probe_h1_to_h4=2.901 Mbpsattack_h2_to_h4=1.049 Mbps
+[DETECTION_CHECK] P=False F=False probe=2.901 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=1 sustained_count=6
+TCP_SAMPLE elapsed_s=33.499 wall_time2026-12-01T16:48:14.041+00:00 total_s1=4.485 Mbps probe_h1_to_h4=2.689 Mbpsattack_h2_to_h4=1.796 Mbps
+[DETECTION_CHECK] P=False F=False probe=2.689 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=1 sustained_count=7
+TCP_SAMPLE elapsed_s=34.041 wall_time2026-12-01T16:48:14.584+00:00 total_s1=3.851 Mbps probe_h1_to_h4=2.733 Mbpsattack_h2_to_h4=1.118 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.733 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=1 sustained_count=8
+P CONDITION LATCHED
+F CONDITION LATCHED
+TIMING event=ATTACK_DETECTED elapsed_s=34.042 wall_time=2026-12-01T16:48:14.584+00:00
+ATTACK CONDITIONS MET WITHIN 5.0 SECOND CORRELATION WINDOW: P=TRUE and F=TRUE attacker=10.0.0.2 expected_victim=10.0.0.4
+DTW VICTIM CANDIDATE: host=h4 ip=10.0.0.4 s2_port=2 distance=0.0080
+SDNMitigation: Exception occurred during handler processing. Backtrace from offending handler [flow_stats_reply_handler] servicing event [EventOFPFlowStatsReply] follows.
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/os_ken/base/app_manager.py", line 289, in _event_loop
+    handler(ev)
+  File "/home/ubuntu/sdn-project/SDN_Mittigation_Stage2_5.py", line 776, in flow_stats_reply_handler
+    self.evaluate_detection(probe_tcp_mbps)
+  File "/home/ubuntu/sdn-project/SDN_Mittigation_Stage2_5.py", line 664, in evaluate_detection
+    if ENABLE_MITIGATION:
+       ^^^^^^^^^^^^^^^^^
+NameError: name 'ENABLE_MITIGATION' is not defined. Did you mean: 'ENABLE_MITTIGATION'?
+TCP_SAMPLE elapsed_s=34.552 wall_time2026-12-01T16:48:15.094+00:00 total_s1=4.807 Mbps probe_h1_to_h4=2.902 Mbpsattack_h2_to_h4=1.905 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.902 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=1 sustained_count=9
+TCP_SAMPLE elapsed_s=35.132 wall_time2026-12-01T16:48:15.674+00:00 total_s1=3.829 Mbps probe_h1_to_h4=2.742 Mbpsattack_h2_to_h4=1.086 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.742 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=1 sustained_count=10
+TCP_SAMPLE elapsed_s=35.696 wall_time2026-12-01T16:48:16.239+00:00 total_s1=4.285 Mbps probe_h1_to_h4=2.940 Mbpsattack_h2_to_h4=1.345 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.940 Threshold=4.360 p_low_count=6 attack_samples=20 burst_count=1 sustained_count=11
+TCP_SAMPLE elapsed_s=36.216 wall_time2026-12-01T16:48:16.758+00:00 total_s1=4.200 Mbps probe_h1_to_h4=2.785 Mbpsattack_h2_to_h4=1.415 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.785 Threshold=4.360 p_low_count=7 attack_samples=20 burst_count=1 sustained_count=12
+TCP_SAMPLE elapsed_s=36.744 wall_time2026-12-01T16:48:17.287+00:00 total_s1=3.770 Mbps probe_h1_to_h4=2.490 Mbpsattack_h2_to_h4=1.280 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.490 Threshold=4.360 p_low_count=8 attack_samples=20 burst_count=1 sustained_count=13
+TCP_SAMPLE elapsed_s=37.249 wall_time2026-12-01T16:48:17.792+00:00 total_s1=4.394 Mbps probe_h1_to_h4=3.172 Mbpsattack_h2_to_h4=1.222 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.172 Threshold=4.360 p_low_count=9 attack_samples=20 burst_count=1 sustained_count=14
+TCP_SAMPLE elapsed_s=37.765 wall_time2026-12-01T16:48:18.307+00:00 total_s1=4.626 Mbps probe_h1_to_h4=2.670 Mbpsattack_h2_to_h4=1.956 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.670 Threshold=4.360 p_low_count=10 attack_samples=20 burst_count=1 sustained_count=15
+TCP_SAMPLE elapsed_s=38.279 wall_time2026-12-01T16:48:18.822+00:00 total_s1=4.358 Mbps probe_h1_to_h4=2.766 Mbpsattack_h2_to_h4=1.592 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.766 Threshold=4.360 p_low_count=11 attack_samples=20 burst_count=1 sustained_count=16
+TCP_SAMPLE elapsed_s=38.874 wall_time2026-12-01T16:48:19.416+00:00 total_s1=3.936 Mbps probe_h1_to_h4=2.717 Mbpsattack_h2_to_h4=1.220 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.717 Threshold=4.360 p_low_count=12 attack_samples=20 burst_count=1 sustained_count=17
+TCP_SAMPLE elapsed_s=39.472 wall_time2026-12-01T16:48:20.015+00:00 total_s1=4.261 Mbps probe_h1_to_h4=2.536 Mbpsattack_h2_to_h4=1.725 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.536 Threshold=4.360 p_low_count=13 attack_samples=20 burst_count=1 sustained_count=18
+TCP_SAMPLE elapsed_s=39.997 wall_time2026-12-01T16:48:20.539+00:00 total_s1=3.801 Mbps probe_h1_to_h4=2.421 Mbpsattack_h2_to_h4=1.380 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.421 Threshold=4.360 p_low_count=14 attack_samples=20 burst_count=1 sustained_count=19
+P CONDITION LATCHED
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=40.495 wall_time2026-12-01T16:48:21.037+00:00 total_s1=4.545 Mbps probe_h1_to_h4=2.427 Mbpsattack_h2_to_h4=2.118 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.427 Threshold=4.360 p_low_count=15 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=41.017 wall_time2026-12-01T16:48:21.559+00:00 total_s1=6.152 Mbps probe_h1_to_h4=3.113 Mbpsattack_h2_to_h4=3.039 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.113 Threshold=4.360 p_low_count=16 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=41.531 wall_time2026-12-01T16:48:22.074+00:00 total_s1=6.925 Mbps probe_h1_to_h4=4.247 Mbpsattack_h2_to_h4=2.679 Mbps
+[DETECTION_CHECK] P=True F=True probe=4.247 Threshold=4.360 p_low_count=17 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=42.064 wall_time2026-12-01T16:48:22.606+00:00 total_s1=4.234 Mbps probe_h1_to_h4=2.429 Mbpsattack_h2_to_h4=1.805 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.429 Threshold=4.360 p_low_count=18 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=42.582 wall_time2026-12-01T16:48:23.124+00:00 total_s1=3.317 Mbps probe_h1_to_h4=1.831 Mbpsattack_h2_to_h4=1.486 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.831 Threshold=4.360 p_low_count=19 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=43.095 wall_time2026-12-01T16:48:23.637+00:00 total_s1=7.699 Mbps probe_h1_to_h4=4.231 Mbpsattack_h2_to_h4=3.469 Mbps
+[DETECTION_CHECK] P=True F=True probe=4.231 Threshold=4.360 p_low_count=20 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=43.596 wall_time2026-12-01T16:48:24.138+00:00 total_s1=4.067 Mbps probe_h1_to_h4=2.435 Mbpsattack_h2_to_h4=1.632 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.435 Threshold=4.360 p_low_count=21 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=44.105 wall_time2026-12-01T16:48:24.647+00:00 total_s1=3.896 Mbps probe_h1_to_h4=1.890 Mbpsattack_h2_to_h4=2.006 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.890 Threshold=4.360 p_low_count=22 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=44.611 wall_time2026-12-01T16:48:25.153+00:00 total_s1=4.338 Mbps probe_h1_to_h4=2.672 Mbpsattack_h2_to_h4=1.666 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.672 Threshold=4.360 p_low_count=23 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=45.125 wall_time2026-12-01T16:48:25.668+00:00 total_s1=4.540 Mbps probe_h1_to_h4=2.420 Mbpsattack_h2_to_h4=2.120 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.420 Threshold=4.360 p_low_count=24 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=45.641 wall_time2026-12-01T16:48:26.183+00:00 total_s1=3.772 Mbps probe_h1_to_h4=2.116 Mbpsattack_h2_to_h4=1.656 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.116 Threshold=4.360 p_low_count=25 attack_samples=20 burst_count=0 sustained_count=20
+P CONDITION LATCHED
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=46.200 wall_time2026-12-01T16:48:26.743+00:00 total_s1=4.219 Mbps probe_h1_to_h4=2.587 Mbpsattack_h2_to_h4=1.632 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.587 Threshold=4.360 p_low_count=26 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=46.739 wall_time2026-12-01T16:48:27.281+00:00 total_s1=5.116 Mbps probe_h1_to_h4=2.668 Mbpsattack_h2_to_h4=2.448 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.668 Threshold=4.360 p_low_count=27 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=47.242 wall_time2026-12-01T16:48:27.784+00:00 total_s1=4.431 Mbps probe_h1_to_h4=2.685 Mbpsattack_h2_to_h4=1.746 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.685 Threshold=4.360 p_low_count=28 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=47.886 wall_time2026-12-01T16:48:28.428+00:00 total_s1=4.499 Mbps probe_h1_to_h4=2.084 Mbpsattack_h2_to_h4=2.415 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.084 Threshold=4.360 p_low_count=29 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=48.394 wall_time2026-12-01T16:48:28.936+00:00 total_s1=4.533 Mbps probe_h1_to_h4=2.385 Mbpsattack_h2_to_h4=2.148 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.385 Threshold=4.360 p_low_count=30 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=48.980 wall_time2026-12-01T16:48:29.523+00:00 total_s1=4.698 Mbps probe_h1_to_h4=2.572 Mbpsattack_h2_to_h4=2.126 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.572 Threshold=4.360 p_low_count=31 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=49.480 wall_time2026-12-01T16:48:30.023+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=32 attack_samples=20 burst_count=0 sustained_count=19
+TCP_SAMPLE elapsed_s=49.981 wall_time2026-12-01T16:48:30.523+00:00 total_s1=5.918 Mbps probe_h1_to_h4=3.400 Mbpsattack_h2_to_h4=2.518 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.400 Threshold=4.360 p_low_count=33 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=50.499 wall_time2026-12-01T16:48:31.041+00:00 total_s1=7.518 Mbps probe_h1_to_h4=4.007 Mbpsattack_h2_to_h4=3.512 Mbps
+[DETECTION_CHECK] P=True F=True probe=4.007 Threshold=4.360 p_low_count=34 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=51.139 wall_time2026-12-01T16:48:31.682+00:00 total_s1=4.183 Mbps probe_h1_to_h4=2.166 Mbpsattack_h2_to_h4=2.017 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.166 Threshold=4.360 p_low_count=35 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=51.667 wall_time2026-12-01T16:48:32.209+00:00 total_s1=9.908 Mbps probe_h1_to_h4=5.034 Mbpsattack_h2_to_h4=4.874 Mbps
+[DETECTION_CHECK] P=False F=True probe=5.034 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=19
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=52.188 wall_time2026-12-01T16:48:32.730+00:00 total_s1=4.713 Mbps probe_h1_to_h4=2.867 Mbpsattack_h2_to_h4=1.847 Mbps
+[DETECTION_CHECK] P=False F=True probe=2.867 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=52.701 wall_time2026-12-01T16:48:33.243+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.000 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=1 sustained_count=18
+TCP_SAMPLE elapsed_s=53.204 wall_time2026-12-01T16:48:33.746+00:00 total_s1=3.941 Mbps probe_h1_to_h4=1.817 Mbpsattack_h2_to_h4=2.125 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.817 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=2 sustained_count=18
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=53.793 wall_time2026-12-01T16:48:34.336+00:00 total_s1=8.129 Mbps probe_h1_to_h4=4.165 Mbpsattack_h2_to_h4=3.964 Mbps
+[DETECTION_CHECK] P=True F=True probe=4.165 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=54.304 wall_time2026-12-01T16:48:34.846+00:00 total_s1=4.811 Mbps probe_h1_to_h4=2.929 Mbpsattack_h2_to_h4=1.883 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.929 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=54.810 wall_time2026-12-01T16:48:35.352+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=6 attack_samples=20 burst_count=2 sustained_count=17
+TCP_SAMPLE elapsed_s=55.382 wall_time2026-12-01T16:48:35.924+00:00 total_s1=5.210 Mbps probe_h1_to_h4=2.616 Mbpsattack_h2_to_h4=2.595 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.616 Threshold=4.360 p_low_count=7 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=56.032 wall_time2026-12-01T16:48:36.575+00:00 total_s1=7.876 Mbps probe_h1_to_h4=4.229 Mbpsattack_h2_to_h4=3.646 Mbps
+[DETECTION_CHECK] P=True F=True probe=4.229 Threshold=4.360 p_low_count=8 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=56.543 wall_time2026-12-01T16:48:37.085+00:00 total_s1=4.855 Mbps probe_h1_to_h4=2.045 Mbpsattack_h2_to_h4=2.810 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.045 Threshold=4.360 p_low_count=9 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=57.055 wall_time2026-12-01T16:48:37.597+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=10 attack_samples=20 burst_count=3 sustained_count=16
+TCP_SAMPLE elapsed_s=57.557 wall_time2026-12-01T16:48:38.100+00:00 total_s1=4.488 Mbps probe_h1_to_h4=2.245 Mbpsattack_h2_to_h4=2.243 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.245 Threshold=4.360 p_low_count=11 attack_samples=20 burst_count=4 sustained_count=16
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=58.070 wall_time2026-12-01T16:48:38.612+00:00 total_s1=9.684 Mbps probe_h1_to_h4=4.911 Mbpsattack_h2_to_h4=4.773 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.911 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=58.568 wall_time2026-12-01T16:48:39.110+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.000 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=4 sustained_count=15
+TCP_SAMPLE elapsed_s=59.069 wall_time2026-12-01T16:48:39.611+00:00 total_s1=7.274 Mbps probe_h1_to_h4=3.619 Mbpsattack_h2_to_h4=3.655 Mbps
+[DETECTION_CHECK] P=False F=True probe=3.619 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=5 sustained_count=15
+TCP_SAMPLE elapsed_s=59.689 wall_time2026-12-01T16:48:40.231+00:00 total_s1=8.615 Mbps probe_h1_to_h4=3.574 Mbpsattack_h2_to_h4=5.041 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.574 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=5 sustained_count=15
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=60.190 wall_time2026-12-01T16:48:40.732+00:00 total_s1=4.472 Mbps probe_h1_to_h4=1.799 Mbpsattack_h2_to_h4=2.673 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.799 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=60.692 wall_time2026-12-01T16:48:41.234+00:00 total_s1=5.203 Mbps probe_h1_to_h4=2.105 Mbpsattack_h2_to_h4=3.098 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.105 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=61.193 wall_time2026-12-01T16:48:41.735+00:00 total_s1=6.903 Mbps probe_h1_to_h4=2.789 Mbpsattack_h2_to_h4=4.114 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.789 Threshold=4.360 p_low_count=6 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=61.694 wall_time2026-12-01T16:48:42.236+00:00 total_s1=6.465 Mbps probe_h1_to_h4=2.818 Mbpsattack_h2_to_h4=3.647 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.818 Threshold=4.360 p_low_count=7 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=62.200 wall_time2026-12-01T16:48:42.742+00:00 total_s1=5.709 Mbps probe_h1_to_h4=2.246 Mbpsattack_h2_to_h4=3.463 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.246 Threshold=4.360 p_low_count=8 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=62.729 wall_time2026-12-01T16:48:43.271+00:00 total_s1=6.052 Mbps probe_h1_to_h4=2.509 Mbpsattack_h2_to_h4=3.543 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.509 Threshold=4.360 p_low_count=9 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=63.277 wall_time2026-12-01T16:48:43.819+00:00 total_s1=6.105 Mbps probe_h1_to_h4=2.446 Mbpsattack_h2_to_h4=3.658 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.446 Threshold=4.360 p_low_count=10 attack_samples=20 burst_count=3 sustained_count=17
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=63.777 wall_time2026-12-01T16:48:44.319+00:00 total_s1=5.983 Mbps probe_h1_to_h4=2.517 Mbpsattack_h2_to_h4=3.465 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.517 Threshold=4.360 p_low_count=11 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=64.282 wall_time2026-12-01T16:48:44.824+00:00 total_s1=4.319 Mbps probe_h1_to_h4=1.761 Mbpsattack_h2_to_h4=2.558 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.761 Threshold=4.360 p_low_count=12 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=64.788 wall_time2026-12-01T16:48:45.330+00:00 total_s1=5.822 Mbps probe_h1_to_h4=2.347 Mbpsattack_h2_to_h4=3.475 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.347 Threshold=4.360 p_low_count=13 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=65.287 wall_time2026-12-01T16:48:45.830+00:00 total_s1=6.930 Mbps probe_h1_to_h4=3.111 Mbpsattack_h2_to_h4=3.819 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.111 Threshold=4.360 p_low_count=14 attack_samples=20 burst_count=2 sustained_count=18
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=65.792 wall_time2026-12-01T16:48:46.334+00:00 total_s1=5.859 Mbps probe_h1_to_h4=2.306 Mbpsattack_h2_to_h4=3.554 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.306 Threshold=4.360 p_low_count=15 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=66.300 wall_time2026-12-01T16:48:46.842+00:00 total_s1=6.983 Mbps probe_h1_to_h4=3.153 Mbpsattack_h2_to_h4=3.830 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.153 Threshold=4.360 p_low_count=16 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=66.798 wall_time2026-12-01T16:48:47.340+00:00 total_s1=6.483 Mbps probe_h1_to_h4=3.003 Mbpsattack_h2_to_h4=3.481 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.003 Threshold=4.360 p_low_count=17 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=67.297 wall_time2026-12-01T16:48:47.839+00:00 total_s1=6.468 Mbps probe_h1_to_h4=2.384 Mbpsattack_h2_to_h4=4.085 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.384 Threshold=4.360 p_low_count=18 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=67.799 wall_time2026-12-01T16:48:48.341+00:00 total_s1=6.710 Mbps probe_h1_to_h4=2.758 Mbpsattack_h2_to_h4=3.952 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.758 Threshold=4.360 p_low_count=19 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=68.306 wall_time2026-12-01T16:48:48.848+00:00 total_s1=6.560 Mbps probe_h1_to_h4=2.560 Mbpsattack_h2_to_h4=4.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.560 Threshold=4.360 p_low_count=20 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=68.810 wall_time2026-12-01T16:48:49.352+00:00 total_s1=6.096 Mbps probe_h1_to_h4=2.589 Mbpsattack_h2_to_h4=3.508 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.589 Threshold=4.360 p_low_count=21 attack_samples=20 burst_count=0 sustained_count=20
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=69.319 wall_time2026-12-01T16:48:49.861+00:00 total_s1=5.831 Mbps probe_h1_to_h4=2.567 Mbpsattack_h2_to_h4=3.264 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.567 Threshold=4.360 p_low_count=22 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=69.883 wall_time2026-12-01T16:48:50.425+00:00 total_s1=4.623 Mbps probe_h1_to_h4=1.913 Mbpsattack_h2_to_h4=2.710 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.913 Threshold=4.360 p_low_count=23 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=70.395 wall_time2026-12-01T16:48:50.937+00:00 total_s1=4.773 Mbps probe_h1_to_h4=2.063 Mbpsattack_h2_to_h4=2.710 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.063 Threshold=4.360 p_low_count=24 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=70.894 wall_time2026-12-01T16:48:51.436+00:00 total_s1=5.062 Mbps probe_h1_to_h4=2.258 Mbpsattack_h2_to_h4=2.804 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.258 Threshold=4.360 p_low_count=25 attack_samples=20 burst_count=0 sustained_count=20
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=71.395 wall_time2026-12-01T16:48:51.937+00:00 total_s1=4.516 Mbps probe_h1_to_h4=1.608 Mbpsattack_h2_to_h4=2.908 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.608 Threshold=4.360 p_low_count=26 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=71.897 wall_time2026-12-01T16:48:52.439+00:00 total_s1=5.175 Mbps probe_h1_to_h4=2.364 Mbpsattack_h2_to_h4=2.811 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.364 Threshold=4.360 p_low_count=27 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=72.425 wall_time2026-12-01T16:48:52.967+00:00 total_s1=4.926 Mbps probe_h1_to_h4=2.228 Mbpsattack_h2_to_h4=2.698 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.228 Threshold=4.360 p_low_count=28 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=72.954 wall_time2026-12-01T16:48:53.496+00:00 total_s1=4.051 Mbps probe_h1_to_h4=1.612 Mbpsattack_h2_to_h4=2.439 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.612 Threshold=4.360 p_low_count=29 attack_samples=20 burst_count=0 sustained_count=20
+TCP_SAMPLE elapsed_s=73.439 wall_time2026-12-01T16:48:53.981+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=30 attack_samples=20 burst_count=0 sustained_count=19
+TCP_SAMPLE elapsed_s=73.952 wall_time2026-12-01T16:48:54.494+00:00 total_s1=5.525 Mbps probe_h1_to_h4=2.406 Mbpsattack_h2_to_h4=3.120 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.406 Threshold=4.360 p_low_count=31 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=74.503 wall_time2026-12-01T16:48:55.045+00:00 total_s1=10.770 Mbps probe_h1_to_h4=4.655 Mbpsattack_h2_to_h4=6.115 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.655 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=19
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=75.007 wall_time2026-12-01T16:48:55.549+00:00 total_s1=4.663 Mbps probe_h1_to_h4=2.261 Mbpsattack_h2_to_h4=2.401 Mbps
+[DETECTION_CHECK] P=False F=True probe=2.261 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=1 sustained_count=19
+TCP_SAMPLE elapsed_s=75.506 wall_time2026-12-01T16:48:56.048+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.000 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=1 sustained_count=18
+TCP_SAMPLE elapsed_s=76.016 wall_time2026-12-01T16:48:56.559+00:00 total_s1=9.949 Mbps probe_h1_to_h4=4.717 Mbpsattack_h2_to_h4=5.232 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.717 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=76.525 wall_time2026-12-01T16:48:57.067+00:00 total_s1=6.363 Mbps probe_h1_to_h4=2.840 Mbpsattack_h2_to_h4=3.523 Mbps
+[DETECTION_CHECK] P=False F=True probe=2.840 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=77.028 wall_time2026-12-01T16:48:57.570+00:00 total_s1=4.044 Mbps probe_h1_to_h4=2.264 Mbpsattack_h2_to_h4=1.780 Mbps
+[DETECTION_CHECK] P=False F=True probe=2.264 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=77.541 wall_time2026-12-01T16:48:58.083+00:00 total_s1=5.001 Mbps probe_h1_to_h4=2.778 Mbpsattack_h2_to_h4=2.223 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.778 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=2 sustained_count=18
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=78.121 wall_time2026-12-01T16:48:58.663+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=2 sustained_count=17
+TCP_SAMPLE elapsed_s=78.624 wall_time2026-12-01T16:48:59.166+00:00 total_s1=6.087 Mbps probe_h1_to_h4=3.728 Mbpsattack_h2_to_h4=2.360 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.728 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=79.129 wall_time2026-12-01T16:48:59.671+00:00 total_s1=9.941 Mbps probe_h1_to_h4=5.873 Mbpsattack_h2_to_h4=4.067 Mbps
+[DETECTION_CHECK] P=False F=True probe=5.873 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=79.647 wall_time2026-12-01T16:49:00.190+00:00 total_s1=5.376 Mbps probe_h1_to_h4=3.178 Mbpsattack_h2_to_h4=2.198 Mbps
+[DETECTION_CHECK] P=False F=True probe=3.178 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=80.147 wall_time2026-12-01T16:49:00.689+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.000 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=3 sustained_count=16
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=80.651 wall_time2026-12-01T16:49:01.194+00:00 total_s1=6.864 Mbps probe_h1_to_h4=2.916 Mbpsattack_h2_to_h4=3.948 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.916 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=81.153 wall_time2026-12-01T16:49:01.695+00:00 total_s1=8.045 Mbps probe_h1_to_h4=6.178 Mbpsattack_h2_to_h4=1.868 Mbps
+[DETECTION_CHECK] P=False F=True probe=6.178 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=81.655 wall_time2026-12-01T16:49:02.197+00:00 total_s1=4.487 Mbps probe_h1_to_h4=2.551 Mbpsattack_h2_to_h4=1.936 Mbps
+[DETECTION_CHECK] P=False F=True probe=2.551 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=82.160 wall_time2026-12-01T16:49:02.702+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.000 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=4 sustained_count=15
+TCP_SAMPLE elapsed_s=82.741 wall_time2026-12-01T16:49:03.283+00:00 total_s1=4.803 Mbps probe_h1_to_h4=2.821 Mbpsattack_h2_to_h4=1.983 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.821 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=5 sustained_count=15
+TCP_SAMPLE elapsed_s=83.255 wall_time2026-12-01T16:49:03.797+00:00 total_s1=4.802 Mbps probe_h1_to_h4=2.885 Mbpsattack_h2_to_h4=1.917 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.885 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=5 sustained_count=15
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=83.761 wall_time2026-12-01T16:49:04.304+00:00 total_s1=4.312 Mbps probe_h1_to_h4=2.508 Mbpsattack_h2_to_h4=1.805 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.508 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=84.273 wall_time2026-12-01T16:49:04.815+00:00 total_s1=9.093 Mbps probe_h1_to_h4=5.058 Mbpsattack_h2_to_h4=4.035 Mbps
+[DETECTION_CHECK] P=False F=True probe=5.058 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=84.771 wall_time2026-12-01T16:49:05.313+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.000 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=4 sustained_count=15
+TCP_SAMPLE elapsed_s=85.271 wall_time2026-12-01T16:49:05.814+00:00 total_s1=9.263 Mbps probe_h1_to_h4=4.930 Mbpsattack_h2_to_h4=4.333 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.930 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=5 sustained_count=15
+TCP_SAMPLE elapsed_s=85.784 wall_time2026-12-01T16:49:06.326+00:00 total_s1=5.861 Mbps probe_h1_to_h4=2.642 Mbpsattack_h2_to_h4=3.219 Mbps
+[DETECTION_CHECK] P=False F=True probe=2.642 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=4 sustained_count=16
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=86.285 wall_time2026-12-01T16:49:06.828+00:00 total_s1=4.585 Mbps probe_h1_to_h4=1.986 Mbpsattack_h2_to_h4=2.600 Mbps
+[DETECTION_CHECK] P=False F=True probe=1.986 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=86.795 wall_time2026-12-01T16:49:07.337+00:00 total_s1=4.332 Mbps probe_h1_to_h4=1.910 Mbpsattack_h2_to_h4=2.421 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.910 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=87.302 wall_time2026-12-01T16:49:07.844+00:00 total_s1=3.866 Mbps probe_h1_to_h4=1.570 Mbpsattack_h2_to_h4=2.296 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.570 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=87.822 wall_time2026-12-01T16:49:08.364+00:00 total_s1=4.312 Mbps probe_h1_to_h4=1.939 Mbpsattack_h2_to_h4=2.373 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.939 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=4 sustained_count=16
+TCP_SAMPLE elapsed_s=88.323 wall_time2026-12-01T16:49:08.865+00:00 total_s1=4.476 Mbps probe_h1_to_h4=2.013 Mbpsattack_h2_to_h4=2.463 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.013 Threshold=4.360 p_low_count=6 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=88.876 wall_time2026-12-01T16:49:09.418+00:00 total_s1=4.954 Mbps probe_h1_to_h4=2.016 Mbpsattack_h2_to_h4=2.938 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.016 Threshold=4.360 p_low_count=7 attack_samples=20 burst_count=3 sustained_count=17
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=89.380 wall_time2026-12-01T16:49:09.922+00:00 total_s1=4.071 Mbps probe_h1_to_h4=1.553 Mbpsattack_h2_to_h4=2.519 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.553 Threshold=4.360 p_low_count=8 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=89.887 wall_time2026-12-01T16:49:10.429+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=9 attack_samples=20 burst_count=3 sustained_count=16
+TCP_SAMPLE elapsed_s=90.398 wall_time2026-12-01T16:49:10.940+00:00 total_s1=8.005 Mbps probe_h1_to_h4=3.527 Mbpsattack_h2_to_h4=4.478 Mbps
+[DETECTION_CHECK] P=True F=True probe=3.527 Threshold=4.360 p_low_count=10 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=90.902 wall_time2026-12-01T16:49:11.444+00:00 total_s1=5.110 Mbps probe_h1_to_h4=2.356 Mbpsattack_h2_to_h4=2.753 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.356 Threshold=4.360 p_low_count=11 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=91.420 wall_time2026-12-01T16:49:11.963+00:00 total_s1=4.852 Mbps probe_h1_to_h4=2.016 Mbpsattack_h2_to_h4=2.836 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.016 Threshold=4.360 p_low_count=12 attack_samples=20 burst_count=3 sustained_count=17
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=91.928 wall_time2026-12-01T16:49:12.470+00:00 total_s1=3.876 Mbps probe_h1_to_h4=1.797 Mbpsattack_h2_to_h4=2.078 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.797 Threshold=4.360 p_low_count=13 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=92.435 wall_time2026-12-01T16:49:12.977+00:00 total_s1=5.131 Mbps probe_h1_to_h4=2.460 Mbpsattack_h2_to_h4=2.671 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.460 Threshold=4.360 p_low_count=14 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=92.934 wall_time2026-12-01T16:49:13.476+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=15 attack_samples=20 burst_count=2 sustained_count=17
+TCP_SAMPLE elapsed_s=93.435 wall_time2026-12-01T16:49:13.977+00:00 total_s1=4.892 Mbps probe_h1_to_h4=2.327 Mbpsattack_h2_to_h4=2.565 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.327 Threshold=4.360 p_low_count=16 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=93.938 wall_time2026-12-01T16:49:14.480+00:00 total_s1=11.199 Mbps probe_h1_to_h4=4.673 Mbpsattack_h2_to_h4=6.525 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.673 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=94.441 wall_time2026-12-01T16:49:14.983+00:00 total_s1=4.869 Mbps probe_h1_to_h4=1.654 Mbpsattack_h2_to_h4=3.215 Mbps
+[DETECTION_CHECK] P=False F=True probe=1.654 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=94.948 wall_time2026-12-01T16:49:15.490+00:00 total_s1=5.310 Mbps probe_h1_to_h4=2.081 Mbpsattack_h2_to_h4=3.229 Mbps
+[DETECTION_CHECK] P=False F=True probe=2.081 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=2 sustained_count=18
+TCP_SAMPLE elapsed_s=95.449 wall_time2026-12-01T16:49:15.991+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=2 sustained_count=17
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=95.967 wall_time2026-12-01T16:49:16.510+00:00 total_s1=6.408 Mbps probe_h1_to_h4=2.129 Mbpsattack_h2_to_h4=4.279 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.129 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=96.486 wall_time2026-12-01T16:49:17.029+00:00 total_s1=4.591 Mbps probe_h1_to_h4=1.758 Mbpsattack_h2_to_h4=2.833 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.758 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=97.064 wall_time2026-12-01T16:49:17.606+00:00 total_s1=3.941 Mbps probe_h1_to_h4=1.211 Mbpsattack_h2_to_h4=2.730 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.211 Threshold=4.360 p_low_count=6 attack_samples=20 burst_count=3 sustained_count=17
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=97.568 wall_time2026-12-01T16:49:18.110+00:00 total_s1=3.955 Mbps probe_h1_to_h4=1.388 Mbpsattack_h2_to_h4=2.567 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.388 Threshold=4.360 p_low_count=7 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=98.082 wall_time2026-12-01T16:49:18.624+00:00 total_s1=4.590 Mbps probe_h1_to_h4=1.591 Mbpsattack_h2_to_h4=2.999 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.591 Threshold=4.360 p_low_count=8 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=98.587 wall_time2026-12-01T16:49:19.129+00:00 total_s1=5.029 Mbps probe_h1_to_h4=1.692 Mbpsattack_h2_to_h4=3.337 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.692 Threshold=4.360 p_low_count=9 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=99.087 wall_time2026-12-01T16:49:19.630+00:00 total_s1=4.597 Mbps probe_h1_to_h4=1.706 Mbpsattack_h2_to_h4=2.891 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.706 Threshold=4.360 p_low_count=10 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=99.597 wall_time2026-12-01T16:49:20.139+00:00 total_s1=3.864 Mbps probe_h1_to_h4=1.746 Mbpsattack_h2_to_h4=2.118 Mbps
+[DETECTION_CHECK] P=True F=True probe=1.746 Threshold=4.360 p_low_count=11 attack_samples=20 burst_count=3 sustained_count=17
+TCP_SAMPLE elapsed_s=100.099 wall_time2026-12-01T16:49:20.641+00:00 total_s1=2.486 Mbps probe_h1_to_h4=2.486 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=2.486 Threshold=4.360 p_low_count=12 attack_samples=20 burst_count=2 sustained_count=17
+TCP_SAMPLE elapsed_s=100.632 wall_time2026-12-01T16:49:21.174+00:00 total_s1=4.831 Mbps probe_h1_to_h4=4.831 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.831 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=2 sustained_count=16
+TCP_SAMPLE elapsed_s=101.222 wall_time2026-12-01T16:49:21.764+00:00 total_s1=4.385 Mbps probe_h1_to_h4=4.385 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.385 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=2 sustained_count=15
+TCP_SAMPLE elapsed_s=101.863 wall_time2026-12-01T16:49:22.406+00:00 total_s1=4.144 Mbps probe_h1_to_h4=4.144 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.144 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=2 sustained_count=14
+TCP_SAMPLE elapsed_s=102.376 wall_time2026-12-01T16:49:22.918+00:00 total_s1=9.905 Mbps probe_h1_to_h4=9.905 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=9.905 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=2 sustained_count=13
+TCP_SAMPLE elapsed_s=102.876 wall_time2026-12-01T16:49:23.418+00:00 total_s1=4.682 Mbps probe_h1_to_h4=4.682 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.682 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=2 sustained_count=12
+F CONDITION LATCHED
+TCP_SAMPLE elapsed_s=103.377 wall_time2026-12-01T16:49:23.919+00:00 total_s1=5.969 Mbps probe_h1_to_h4=5.969 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=5.969 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=12
+TCP_SAMPLE elapsed_s=103.878 wall_time2026-12-01T16:49:24.421+00:00 total_s1=4.543 Mbps probe_h1_to_h4=4.543 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=4.543 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=11
+TCP_SAMPLE elapsed_s=104.388 wall_time2026-12-01T16:49:24.930+00:00 total_s1=7.671 Mbps probe_h1_to_h4=7.671 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=7.671 Threshold=4.360 p_low_count=0 attack_samples=20 burst_count=1 sustained_count=10
+TCP_SAMPLE elapsed_s=104.902 wall_time2026-12-01T16:49:25.444+00:00 total_s1=0.764 Mbps probe_h1_to_h4=0.764 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.764 Threshold=4.360 p_low_count=1 attack_samples=20 burst_count=1 sustained_count=9
+TCP_SAMPLE elapsed_s=105.428 wall_time2026-12-01T16:49:25.970+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=False F=True probe=0.000 Threshold=4.360 p_low_count=2 attack_samples=20 burst_count=1 sustained_count=8
+TCP_SAMPLE elapsed_s=106.006 wall_time2026-12-01T16:49:26.548+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=True probe=0.000 Threshold=4.360 p_low_count=3 attack_samples=20 burst_count=0 sustained_count=8
+P CONDITION LATCHED
+TCP_SAMPLE elapsed_s=106.538 wall_time2026-12-01T16:49:27.080+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=False probe=0.000 Threshold=4.360 p_low_count=4 attack_samples=20 burst_count=0 sustained_count=7
+TCP_SAMPLE elapsed_s=107.048 wall_time2026-12-01T16:49:27.590+00:00 total_s1=0.000 Mbps probe_h1_to_h4=0.000 Mbpsattack_h2_to_h4=0.000 Mbps
+[DETECTION_CHECK] P=True F=False probe=0.000 Threshold=4.360 p_low_count=5 attack_samples=20 burst_count=0 sustained_count=6
+SWITCH DISCONNECTED: dpid=1
+SWITCH DISCONNECTED: dpid=2

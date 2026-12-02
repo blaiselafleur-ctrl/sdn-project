@@ -1,0 +1,21 @@
+[2026-12-01T16:08:31+00:00] =================================================================
+[2026-12-01T16:08:31+00:00] STARTING group_B_trial_02
+[2026-12-01T16:08:31+00:00] Group: Attack with mitigation
+[2026-12-01T16:08:31+00:00] Mitigation enabled: True
+[2026-12-01T16:08:31+00:00] Probe duration: 100s
+[2026-12-01T16:08:31+00:00] Attack duration=70s burst=0.8s period=1.0s
+[2026-12-01T16:08:32+00:00] Starting Mininet topology.
+[2026-12-01T16:08:34+00:00] Both switches connected to OS-Ken.
+[2026-12-01T16:08:34+00:00] Starting legitimate h1 -> h4 iperf3 probe on port 1200.
+[2026-12-01T16:08:35+00:00] Waiting for controller to establish its 40-sample legitimate baseline.
+[2026-12-01T16:08:58+00:00] Controller baseline established: 4.514 Mbps
+[2026-12-01T16:08:58+00:00] Starting attack after baseline establishment.
+[2026-12-01T16:09:00+00:00] Attack processes started.
+[2026-12-01T16:10:10+00:00] Attack traffic completed.
+[2026-12-01T16:10:16+00:00] Legitimate probe completed.
+[2026-12-01T16:10:19+00:00] Trial completed: group_B_trial_02
+[2026-12-01T16:10:19+00:00] Probe receiver throughput: 3.3275 Mbps
+[2026-12-01T16:10:19+00:00] Attack detected: True
+[2026-12-01T16:10:19+00:00] Mitigation installed: False
+[2026-12-01T16:10:19+00:00] Stopping Mininet.
+[2026-12-01T16:10:19+00:00] Finished cleanup for group_B_trial_02.

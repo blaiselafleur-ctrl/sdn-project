@@ -1,0 +1,2 @@
+Sending periodic TCP bursts to 10.0.0.4:5001 for 70.0s (burst=0.8s, period=1.0s)
+Client finished; bytes accepted by local TCP socket: 22,769,664; send timeouts: 6 burst cycles: 69

@@ -20,12 +20,12 @@ Important experiment requirement:
     baseline and attack measurements. P measures this flow, not the attack
     flow, so attack traffic cannot artificially inflate the P metric.
 """
-
+from datetime import datetime
 import math
 import statistics
 import time
 from collections import deque
-
+import os
 from os_ken.base import app_manager
 from os_ken.controller import ofp_event
 from os_ken.controller.handler import (
@@ -73,12 +73,17 @@ P_THRESHOLD = 0.85               # P triggers below 85% of baseline
 P_CONFIRM_SAMPLES = 3            # require three consecutive low samples
 TCP_BURST_RATIO = 3.0            # current rate / previous rate
 TCP_BURST_MIN_MBPS = 0.02        # ignore tiny rate changes
-TCP_BURST_COUNT = 5              # number of upward transitions in window
+TCP_BURST_COUNT = 2              # number of upward transitions in window
+
+TCP_SUSTAINED_MIN_MBPS = 0.10
+TCP_SUSTAINED_MIN_SAMPLES = 8
 
 MITIGATION_PRIORITY = 65535
 MITIGATION_HARD_TIMEOUT = 30
+DETECTION_CORRELATION_WINDOW = 5.0
 MITIGATION_COOKIE = 0x53444E0000000001
 
+ENABLE_MITTIGATION = (os.getenv("SDN_ENABLE_MITIGATION", "1") != "0")
 
 class SDNMitigation(app_manager.OSKenApp):
 
@@ -86,6 +91,10 @@ class SDNMitigation(app_manager.OSKenApp):
 
     def __init__(self, *args, **kwargs):
         super(SDNMitigation, self).__init__(*args, **kwargs)
+
+        self.controller_start_monotonic = time.monotonic()
+        self.probe_first_seen_logged = False
+        self.attack_first_seen_logged = False
 
         self.mac_to_port = {}
         self.datapaths = {}
@@ -108,6 +117,8 @@ class SDNMitigation(app_manager.OSKenApp):
 
         self.p_condition = False
         self.f_condition = False
+        self.p_condition_since = None
+        self.f_condition_since = None
         self.attack_confirmed = False
 
         self.mitigation_active = False
@@ -148,6 +159,19 @@ class SDNMitigation(app_manager.OSKenApp):
             hard_timeout=hard_timeout
         )
         datapath.send_msg(flow_mod)
+
+    def log_timing(self, event):
+        elapsed = time.monotonic() - self.controller_start_monotonic
+        wall_time = datetime.now().astimezone().isoformat(
+            timespec="milliseconds"
+        )
+
+        self.logger.info(
+            "TIMING event=%s elapsed_s=%.3f wall_time=%s",
+            event,
+            elapsed,
+            wall_time
+        )
 
     def install_mitigation(self, victim_ip):
         """Drop TCP packets from the configured attacker to the victim."""
@@ -191,7 +215,7 @@ class SDNMitigation(app_manager.OSKenApp):
 
         self.mitigation_active = True
         self.mitigation_until = time.monotonic() + MITIGATION_HARD_TIMEOUT
-
+        self.log_timing("MITIGATION_INSTALLED")
         self.logger.warning(
             "MITIGATION INSTALLED: attacker=%s victim=%s protocol=TCP "
             "switch=s1 ingress_port=2 hard_timeout=%ss",
@@ -224,6 +248,9 @@ class SDNMitigation(app_manager.OSKenApp):
         self.mitigation_until = 0.0
         # Allow a still-active attack to be detected and mitigated again.
         self.attack_confirmed = False
+        self.p_condition_since = None
+        self.f_condition_since = None
+        self.log_timing("MITIGATION_REMOVED")
         self.logger.info("MITIGATION REMOVED")
 
     # -----------------------------------------------------------------
@@ -487,6 +514,17 @@ class SDNMitigation(app_manager.OSKenApp):
         #Waiting: do not collect baseline samples until legitimate
         #h1 -> h4 TCP traffic has actually been observed.
 
+        if current_probe_mbps > 0 and not self.probe_first_seen_logged:
+            self.probe_first_seen_logged = True
+            self.log_timing("Probe_first_seen")
+
+        if(
+            not self.attack_first_seen_logged
+            and any(rate > 0 for rate in self.attack_samples)
+        ):
+            self.attack_first_seen_logged = True
+            self.log_timing("ATTACK_FIRST_SEEN")
+
         if not self.probe_detected:
             if current_probe_mbps > 0:
                 self.probe_detected = True
@@ -517,7 +555,7 @@ class SDNMitigation(app_manager.OSKenApp):
                     self.probe_detected = False
                 else:
                     self.performance_baseline = baseline
-
+                    self.log_timing("BASELINE_ESTABLISHED")
                     self.logger.info(
                         "P BASELINE ESTABLISHED: h1 -> h4 median =%.3f Mbps "
                         "from %s samples",
@@ -540,17 +578,69 @@ class SDNMitigation(app_manager.OSKenApp):
         attack_samples = list(self.attack_samples)
         burst_count = self.dss_burst_count(attack_samples)
 
-        self.f_condition = (
-            len(attack_samples) >= WINDOW_SAMPLES
-            and burst_count >= TCP_BURST_COUNT
+        sustained_count = sum(
+            rate >= TCP_SUSTAINED_MIN_MBPS
+            for rate in attack_samples
         )
 
-        if self.p_condition and self.f_condition and not self.attack_confirmed:
+        self.f_condition = (
+            len(attack_samples) >= WINDOW_SAMPLES
+            and (
+		burst_count >= TCP_BURST_COUNT
+		or sustained_count >= TCP_SUSTAINED_MIN_SAMPLES
+		)
+	)
+
+        self.logger.info(
+            "[DETECTION_CHECK] P=%s F=%s probe=%.3f "
+            "Threshold=%.3f p_low_count=%s "
+            "attack_samples=%s burst_count=%s sustained_count=%s",
+            self.p_condition,
+            self.f_condition,
+            current_probe_mbps,
+            threshold,
+            self.p_low_count,
+            len(attack_samples),
+            burst_count,
+            sustained_count
+        )
+
+            # Temporal correlation of P and F conditions.
+        now = time.monotonic()
+
+        if self.p_condition and self.p_condition_since is None:
+            self.p_condition_since = now
+            self.logger.info("P CONDITION LATCHED")
+
+        if self.f_condition and self.f_condition_since is None:
+            self.f_condition_since = now
+            self.logger.info("F CONDITION LATCHED")
+
+        # Expire conditions outside the correlation window.
+        if (
+            self.p_condition_since is not None
+            and now - self.p_condition_since > DETECTION_CORRELATION_WINDOW
+        ):
+            self.p_condition_since = None
+
+        if (
+            self.f_condition_since is not None
+            and now - self.f_condition_since > DETECTION_CORRELATION_WINDOW
+        ):
+            self.f_condition_since = None
+
+        p_recent = self.p_condition_since is not None
+        f_recent = self.f_condition_since is not None
+
+        if p_recent and f_recent and not self.attack_confirmed:
             self.attack_confirmed = True
 
+            self.log_timing("ATTACK_DETECTED")
+
             self.logger.warning(
-                "ATTACK CONDITIONS MET: P=TRUE and F= TRUE "
-                "attacker=%s expected_victim=%s",
+                "ATTACK CONDITIONS MET WITHIN %.1f SECOND CORRELATION WINDOW: "
+                "P=TRUE and F=TRUE attacker=%s expected_victim=%s",
+                DETECTION_CORRELATION_WINDOW,
                 ATTACKER_IP,
                 EXPECTED_VICTIM_IP
             )
@@ -559,19 +649,26 @@ class SDNMitigation(app_manager.OSKenApp):
 
             if victim_ip is None:
                 self.logger.warning(
-                    "No mitigation installed: DTW victim identifcation unavailable"
+                    "No mitigation installed: DTW victim identification unavailable"
                 )
 
             elif victim_ip != EXPECTED_VICTIM_IP:
                 self.logger.warning(
-                    "No mitigation installed: DTW candidate %s does not match" 
+                    "No mitigation installed: DTW candidate %s does not match "
                     "configured victim %s",
                     victim_ip,
                     EXPECTED_VICTIM_IP
                 )
 
             else:
-                self.install_mitigation(victim_ip)
+                if ENABLE_MITIGATION:
+                    self.install_mitigation(victim_ip)
+                else:
+                    self.logger.warning(
+                        "MITIGATION DISABLED: attack detected and victim "
+                        "identified, but no drop rule will be installed"
+                    )
+
     # -----------------------------------------------------------------
     # Process flow statistics
     # -----------------------------------------------------------------
@@ -660,10 +757,20 @@ class SDNMitigation(app_manager.OSKenApp):
         if dpid == S1_DPID:
             self.attack_samples.append(attack_tcp_mbps)
 
+            elapsed = time.monotonic() - self.controller_start_monotonic
+            wall_time = datetime.now().astimezone().isoformat(
+                timespec="milliseconds"
+            )
+
             self.logger.info(
-                "TCP_SAMPLE total_s1=%.3f Mbps "
-                "probe_h1_to_h4=%.3f Mbps attack_h2_to_h4=%.3f Mbps",
-                total_tcp_mbps, probe_tcp_mbps, attack_tcp_mbps
+                "TCP_SAMPLE elapsed_s=%.3f wall_time%s "
+                "total_s1=%.3f Mbps probe_h1_to_h4=%.3f Mbps"
+                "attack_h2_to_h4=%.3f Mbps",
+                elapsed,
+                wall_time,
+                total_tcp_mbps,
+                probe_tcp_mbps,
+                attack_tcp_mbps
             )
 
             self.evaluate_detection(probe_tcp_mbps)

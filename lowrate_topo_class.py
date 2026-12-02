@@ -45,7 +45,7 @@ def create_topology():
     net.addLink(h3, s1, bw=100)
 
     # Preserve the original inter-switch traffic shaping.
-    net.addLink(s1, s2, bw=10, delay="5ms")
+    net.addLink(s1, s2, bw=10, delay="5ms", max_queue_size=100)
 
     net.addLink(h4, s2, bw=100)
     net.addLink(h5, s2, bw=100)
